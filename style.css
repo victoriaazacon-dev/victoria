@@ -1,0 +1,38 @@
+body { 
+    color: rgb(57, 85, 98);
+background: rgba(153, 165, 163, 0.064);
+margin: 0px;
+font-family: "Pacifico", cursive;
+}
+
+header{
+    border-bottom: solid 2px rgb rgb(56, 75, 75);
+    padding: 20px;
+font-size: 32px;
+color: rgb(13, 14, 13);
+}
+
+section{
+    background: rgb(81, 76, 85);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
+
+h1{
+    font-size: 40px;
+}
+
+p{
+    font-size: 20px;
+}
+
+
+img {
+    height: 200px;
+}
